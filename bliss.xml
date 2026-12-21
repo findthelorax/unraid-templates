@@ -23,7 +23,7 @@ Out of the box you have 100 fixes included as a trial, but I recommend that you 
   <Category>Tools:</Category>
   <WebUI>http://[IP]:[PORT:3220]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.blisshq.com/images/logo_551x198.png</Icon>
+  <Icon>https://raw.githubusercontent.com/findthelorax/unraid-templates/main/images/bliss-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
